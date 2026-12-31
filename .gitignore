@@ -1,2 +1,6 @@
 __pycache__/
 .venv/
+# Share the project skills; the rest of .omc/ is local state.
+!/.omc/
+/.omc/*
+!/.omc/skills/
