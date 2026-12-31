@@ -811,48 +811,48 @@
     },
     {
       "button_id": 198,
-      "name": "",
+      "name": "POWER_ON",
       "steps": [
         {
           "device_id": 1,
           "command_id": 198,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 1,
           "command_id": 197,
           "button_code": 0,
           "duration": 2,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 3,
           "command_id": 198,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 2,
           "command_id": 198,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 6,
           "command_id": 198,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
-          "device_id": 0,
+          "device_id": 255,
           "command_id": 255,
-          "button_code": 281474976645120,
-          "duration": 0,
+          "button_code": 281474976710655,
+          "duration": 255,
           "delay": 30
         },
         {
@@ -860,76 +860,76 @@
           "command_id": 198,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 3,
           "command_id": 197,
           "button_code": 0,
           "duration": 0,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 2,
           "command_id": 197,
           "button_code": 0,
           "duration": 0,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 6,
           "command_id": 197,
           "button_code": 0,
           "duration": 0,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 4,
           "command_id": 197,
           "button_code": 0,
           "duration": 0,
-          "delay": 0
+          "delay": 255
         }
       ]
     },
     {
       "button_id": 199,
-      "name": "",
+      "name": "POWER_OFF",
       "steps": [
         {
           "device_id": 4,
           "command_id": 199,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 3,
           "command_id": 199,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 2,
           "command_id": 199,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 6,
           "command_id": 199,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         },
         {
           "device_id": 1,
           "command_id": 199,
           "button_code": 0,
           "duration": 1,
-          "delay": 0
+          "delay": 255
         }
       ]
     }
