@@ -87,16 +87,6 @@
       "name": "POWER_ON",
       "steps": [
         {
-          "command_id": 2,
-          "duration": 0,
-          "delay": 0
-        },
-        {
-          "command_id": 255,
-          "duration": 0,
-          "delay": 2
-        },
-        {
           "command_id": 1,
           "duration": 0,
           "delay": 0
@@ -105,25 +95,10 @@
     },
     {
       "button_id": 199,
-      "name": "POWER_Off",
+      "name": "POWER_OFF",
       "steps": [
         {
-          "command_id": 1,
-          "duration": 0,
-          "delay": 0
-        },
-        {
-          "command_id": 255,
-          "duration": 0,
-          "delay": 30
-        },
-        {
           "command_id": 2,
-          "duration": 0,
-          "delay": 0
-        },
-        {
-          "command_id": 255,
           "duration": 0,
           "delay": 0
         }

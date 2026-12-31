@@ -19,7 +19,7 @@ Exported the hub to hub/
 You need [uv](https://docs.astral.sh/uv/). It installs the right Python and the pinned `sofabaton-x` library.
 
 1. Clone the repo and run `uv sync`.
-2. Tell `hubconfig` where the hub is: `export SOFABATON_HUB=<your hub's IP address>` (mine is `192.168.0.59`), or pass `--hub` on each command.
+2. Tell `hubconfig` where the hub is: `export SOFABATON_HUB=<your hub's IP address>` (mine is `192.168.0.116`), or pass `--hub` on each command.
 3. Fully close the Sofabaton app on every phone and tablet. While the app is connected to the hub, `hubconfig` can't take control of it and stops with "hub not controllable".
 4. If you are setting up your own hub, run `uv run hubconfig export` first. Export replaces the files in `hub/` with your hub's configuration. If you skip it, `apply` tries to make your hub match my files. It stops before deleting any of your devices or activities unless you pass `--allow-delete`, but it can still add mine and change yours.
 
@@ -43,6 +43,12 @@ The files leave out values that change on their own, such as timestamps and whet
 ## How `hubconfig` talks to the hub
 
 `hubconfig` talks to the hub through [sofabaton-x](https://github.com/m3tac0de/home-assistant-sofabaton-x1s/tree/main/sofabaton-x), an unofficial library for the hub's protocol, published on PyPI. The library's planner compares the files with the live hub and lists the entries that differ, and `apply` writes only those entries.
+
+## How the projector is switched
+
+The **Projector Power** device sends an MQTT message to Home Assistant, which turns the projector on or off over the network with PJLink, a standard protocol for controlling projectors. The Home Assistant side isn't in this repo. It is two automations, one for each message, and each runs a shell command that sends `%1POWR 1` (on) or `%1POWR 0` (off), ended by a carriage return, to port 4352 on the projector. PJLink has to be enabled on the projector, without a password. The projector's smart plug has to stay on, because the projector can't answer PJLink without power.
+
+The **Projector** device is the hub's Bluetooth connection to the projector, used for menus and arrow keys. Each activity that uses its buttons still tells it to power on and off, because the hub otherwise drops its buttons from the activity. The device's own power macros are empty, so it doesn't press any key when that happens.
 
 ## How the receiver commands work
 
