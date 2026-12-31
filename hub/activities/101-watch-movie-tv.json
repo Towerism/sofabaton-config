@@ -340,13 +340,13 @@
           "command_id": 89,
           "button_code": 0,
           "duration": 0,
-          "delay": 255
+          "delay": 0
         },
         {
-          "device_id": 255,
+          "device_id": 0,
           "command_id": 255,
-          "button_code": 281474976710655,
-          "duration": 255,
+          "button_code": 281474976645120,
+          "duration": 0,
           "delay": 4
         },
         {
@@ -354,21 +354,21 @@
           "command_id": 86,
           "button_code": 0,
           "duration": 0,
-          "delay": 255
+          "delay": 0
         },
         {
           "device_id": 1,
           "command_id": 93,
           "button_code": 0,
           "duration": 0,
-          "delay": 255
+          "delay": 0
         },
         {
           "device_id": 3,
           "command_id": 31,
           "button_code": 0,
           "duration": 0,
-          "delay": 255
+          "delay": 0
         }
       ]
     },

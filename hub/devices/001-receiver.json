@@ -16,7 +16,7 @@
     "device_type": 16,
     "code_id_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
     "hide": 0,
-    "input_flag": 2,
+    "input_flag": 4,
     "channel": 0,
     "ip_address": "192.168.0.74",
     "poll_time": -1,

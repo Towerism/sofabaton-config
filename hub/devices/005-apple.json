@@ -737,6 +737,16 @@
         {
           "command_id": 255,
           "duration": 0,
+          "delay": 4
+        },
+        {
+          "command_id": 42,
+          "duration": 0,
+          "delay": 0
+        },
+        {
+          "command_id": 255,
+          "duration": 0,
           "delay": 0
         }
       ]

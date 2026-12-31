@@ -345,13 +345,6 @@
           "delay": 0
         },
         {
-          "device_id": 3,
-          "command_id": 198,
-          "button_code": 0,
-          "duration": 1,
-          "delay": 0
-        },
-        {
           "device_id": 1,
           "command_id": 197,
           "button_code": 0,
@@ -369,7 +362,7 @@
           "device_id": 1,
           "command_id": 197,
           "button_code": 0,
-          "duration": 3,
+          "duration": 4,
           "delay": 0
         },
         {
@@ -392,13 +385,6 @@
           "button_code": 0,
           "duration": 0,
           "delay": 0
-        },
-        {
-          "device_id": 3,
-          "command_id": 197,
-          "button_code": 0,
-          "duration": 0,
-          "delay": 0
         }
       ]
     },
@@ -408,13 +394,6 @@
       "steps": [
         {
           "device_id": 4,
-          "command_id": 199,
-          "button_code": 0,
-          "duration": 1,
-          "delay": 0
-        },
-        {
-          "device_id": 3,
           "command_id": 199,
           "button_code": 0,
           "duration": 1,
@@ -444,7 +423,7 @@
         {
           "device_id": 0,
           "command_id": 255,
-          "button_code": 281474976645120,
+          "button_code": 281474976645121,
           "duration": 0,
           "delay": 60
         },
@@ -468,7 +447,6 @@
   "referenced_source_device_ids": [
     1,
     2,
-    3,
     4,
     6
   ],
