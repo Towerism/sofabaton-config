@@ -5,7 +5,7 @@ description = "Keep a Sofabaton X2 hub's configuration in files: export, plan, a
 requires-python = ">=3.11"
 # sofabaton-x speaks the hub's protocol and plans/applies edits; pinned because
 # the file format follows its hub_bundle schema.
-dependencies = ["sofabaton-x==0.2.6"]
+dependencies = ["sofabaton-x==0.2.9"]
 
 [project.scripts]
 hubconfig = "sofabaton_config:main"

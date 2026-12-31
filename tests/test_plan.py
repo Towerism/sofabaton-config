@@ -11,11 +11,11 @@ CONFIG = Path(__file__).resolve().parent.parent / "hub"
 
 
 def live_hub(config):
-    """What the hub reports: the same configuration plus its live power bytes."""
+    """What the hub reports: the same configuration plus its live state."""
     live = copy.deepcopy(config)
     for kind in KINDS:
         for row in live[kind]:
-            row["device"]["power_state"] = 1
+            row["device"].update(power_state=1, input_flag=0)
     return live
 
 
@@ -27,6 +27,16 @@ def test_unchanged_config_plans_nothing():
     config = load_config(CONFIG)
 
     assert plan(live_hub(config), config).items == ()
+
+
+def test_the_input_the_receiver_was_last_switched_to_is_not_a_change():
+    # Seen on the hub: the receiver's input_flag went from 1 to 6 when an activity selected its sixth input.
+    config = load_config(CONFIG)
+    live = live_hub(config)
+    receiver = next(row for row in live["devices"] if row["device"]["name"] == "Receiver")
+    receiver["device"]["input_flag"] = 6
+
+    assert plan(live, config).items == ()
 
 
 def test_renamed_command_plans_exactly_one_rename():

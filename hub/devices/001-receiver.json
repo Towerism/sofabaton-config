@@ -16,7 +16,6 @@
     "device_type": 16,
     "code_id_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
     "hide": 0,
-    "input_flag": 4,
     "channel": 0,
     "ip_address": "192.168.0.74",
     "poll_time": -1,
@@ -44,7 +43,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 17 13",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 50 57 4f 4e 00 00",
-        "persist_tail_hex": "3f"
+        "persist_tail_hex": "3f",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?PWON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -55,7 +64,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 17 18",
         "data_hex": "00 45 00 41 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 50 57 53 54 41 4e 44 42 59 00 00",
-        "persist_tail_hex": "24"
+        "persist_tail_hex": "24",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?PWSTANDBY",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -66,7 +85,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 02 00",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 55 50 00 00",
-        "persist_tail_hex": "8e"
+        "persist_tail_hex": "8e",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MVUP",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -77,7 +106,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 6f",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 44 4f 57 4e 00 00",
-        "persist_tail_hex": "65"
+        "persist_tail_hex": "65",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MVDOWN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -88,7 +127,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 04 62",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 55 4f 4e 00 00",
-        "persist_tail_hex": "27"
+        "persist_tail_hex": "27",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MUON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -99,7 +148,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 04 63",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 55 4f 46 46 00 00",
-        "persist_tail_hex": "e2"
+        "persist_tail_hex": "e2",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MUOFF",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -110,7 +169,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 13 88",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 32 30 00 00",
-        "persist_tail_hex": "79"
+        "persist_tail_hex": "79",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV20",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -121,7 +190,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 17 1e",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 35 30 00 00",
-        "persist_tail_hex": "19"
+        "persist_tail_hex": "19",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV50",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -132,7 +211,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 17 59",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 38 30 00 00",
-        "persist_tail_hex": "5a"
+        "persist_tail_hex": "5a",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV80",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -143,7 +232,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 02 63",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 4e 45 54 00 00",
-        "persist_tail_hex": "5b"
+        "persist_tail_hex": "5b",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SINET",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -154,7 +253,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 03 d1",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 42 54 00 00",
-        "persist_tail_hex": "a3"
+        "persist_tail_hex": "a3",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIBT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -165,7 +274,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 03 78",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 54 56 00 00",
-        "persist_tail_hex": "64"
+        "persist_tail_hex": "64",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SITV",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -176,7 +295,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 03 09",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 42 44 00 00",
-        "persist_tail_hex": "b1"
+        "persist_tail_hex": "b1",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIBD",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -187,7 +316,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 01 4d",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 44 56 44 00 00",
-        "persist_tail_hex": "8f"
+        "persist_tail_hex": "8f",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIDVD",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -198,7 +337,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 02 0a",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 43 44 00 00",
-        "persist_tail_hex": "2a"
+        "persist_tail_hex": "2a",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SICD",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -209,7 +358,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 04 bc",
         "data_hex": "00 45 00 41 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 53 41 54 2f 43 42 4c 00 00",
-        "persist_tail_hex": "1d"
+        "persist_tail_hex": "1d",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SISAT/CBL",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -220,7 +379,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 04 bd",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 47 41 4d 45 00 00",
-        "persist_tail_hex": "dc"
+        "persist_tail_hex": "dc",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIGAME",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -231,7 +400,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 05 86",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 41 55 58 31 00 00",
-        "persist_tail_hex": "8f"
+        "persist_tail_hex": "8f",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIAUX1",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -242,7 +421,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 05 eb",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 50 48 4f 4e 4f 00 00",
-        "persist_tail_hex": "01"
+        "persist_tail_hex": "01",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIPHONO",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -253,7 +442,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 06 b0",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 54 55 4e 45 52 00 00",
-        "persist_tail_hex": "db"
+        "persist_tail_hex": "db",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SITUNER",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -264,7 +463,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 14",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 53 54 45 52 45 4f 00 00",
-        "persist_tail_hex": "ee"
+        "persist_tail_hex": "ee",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSSTEREO",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -275,7 +484,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 15",
         "data_hex": "00 4a 00 46 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 4d 43 48 25 32 30 53 54 45 52 45 4f 00 00",
-        "persist_tail_hex": "50"
+        "persist_tail_hex": "50",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSMCH%20STEREO",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -286,7 +505,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 17",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 44 49 52 45 43 54 00 00",
-        "persist_tail_hex": "c3"
+        "persist_tail_hex": "c3",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSDIRECT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -297,7 +526,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 18",
         "data_hex": "00 4b 00 47 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 50 55 52 45 25 32 30 44 49 52 45 43 54 00 00",
-        "persist_tail_hex": "51"
+        "persist_tail_hex": "51",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSPURE%20DIRECT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -308,7 +547,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 19",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 4d 4f 56 49 45 00 00",
-        "persist_tail_hex": "2d"
+        "persist_tail_hex": "2d",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSMOVIE",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -319,7 +568,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 1a",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 4d 55 53 49 43 00 00",
-        "persist_tail_hex": "30"
+        "persist_tail_hex": "30",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSMUSIC",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -330,7 +589,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 1b",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 47 41 4d 45 00 00",
-        "persist_tail_hex": "e6"
+        "persist_tail_hex": "e6",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSGAME",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -341,7 +610,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 76",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 45 4e 54 00 00",
-        "persist_tail_hex": "af"
+        "persist_tail_hex": "af",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNENT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -352,7 +631,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 78",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 52 54 4e 00 00",
-        "persist_tail_hex": "68"
+        "persist_tail_hex": "68",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNRTN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -363,7 +652,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 79",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 43 55 50 00 00",
-        "persist_tail_hex": "5f"
+        "persist_tail_hex": "5f",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNCUP",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -374,7 +673,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 7a",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 43 44 4e 00 00",
-        "persist_tail_hex": "20"
+        "persist_tail_hex": "20",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNCDN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -385,7 +694,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 7b",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 43 4c 54 00 00",
-        "persist_tail_hex": "22"
+        "persist_tail_hex": "22",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNCLT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -396,7 +715,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 7c",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 43 52 54 00 00",
-        "persist_tail_hex": "9c"
+        "persist_tail_hex": "9c",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNCRT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -407,7 +736,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 07 7d",
         "data_hex": "00 46 00 42 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 4d 45 4e 25 32 30 4f 4e 00 00",
-        "persist_tail_hex": "ab"
+        "persist_tail_hex": "ab",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNMEN%20ON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -418,7 +757,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 71",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 50 41 4e 55 50 00 00",
-        "persist_tail_hex": "03"
+        "persist_tail_hex": "03",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TPANUP",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -429,7 +778,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 72",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 50 41 4e 44 4f 57 4e 00 00",
-        "persist_tail_hex": "6e"
+        "persist_tail_hex": "6e",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TPANDOWN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -440,7 +799,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 c3 58",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 4f 50 54 00 00",
-        "persist_tail_hex": "0b"
+        "persist_tail_hex": "0b",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNOPT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -451,7 +820,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 c3 59",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 49 4e 46 00 00",
-        "persist_tail_hex": "09"
+        "persist_tail_hex": "09",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNINF",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -462,7 +841,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 c3 57",
         "data_hex": "00 46 00 42 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 4e 4d 45 4e 25 32 30 4f 4e 00 00",
-        "persist_tail_hex": "bd"
+        "persist_tail_hex": "bd",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MNMEN%20ON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -473,7 +862,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 61",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 41 00 00",
-        "persist_tail_hex": "e3"
+        "persist_tail_hex": "e3",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9A",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -484,7 +883,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 62",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 42 00 00",
-        "persist_tail_hex": "4d"
+        "persist_tail_hex": "4d",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9B",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -495,7 +904,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 63",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 43 00 00",
-        "persist_tail_hex": "f7"
+        "persist_tail_hex": "f7",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9C",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -506,7 +925,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 64",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 44 00 00",
-        "persist_tail_hex": "07"
+        "persist_tail_hex": "07",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9D",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -517,7 +946,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 65",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 45 00 00",
-        "persist_tail_hex": "07"
+        "persist_tail_hex": "07",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9E",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -528,7 +967,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 66",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 48 00 00",
-        "persist_tail_hex": "fc"
+        "persist_tail_hex": "fc",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9H",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -539,7 +988,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 67",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 49 00 00",
-        "persist_tail_hex": "f5"
+        "persist_tail_hex": "f5",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9I",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -550,7 +1009,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 68",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 47 00 00",
-        "persist_tail_hex": "f6"
+        "persist_tail_hex": "f6",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9G",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -561,7 +1030,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 69",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 4a 00 00",
-        "persist_tail_hex": "98"
+        "persist_tail_hex": "98",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9J",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -572,7 +1051,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 ea 6a",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4e 53 39 4b 00 00",
-        "persist_tail_hex": "fc"
+        "persist_tail_hex": "fc",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?NS9K",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -583,7 +1072,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 75 3c",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 4d 50 4c 41 59 00 00",
-        "persist_tail_hex": "2a"
+        "persist_tail_hex": "2a",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIMPLAY",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -594,7 +1093,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 75 3d",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 4e 45 54 00 00",
-        "persist_tail_hex": "08"
+        "persist_tail_hex": "08",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SINET",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -605,7 +1114,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 75 3e",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 49 52 41 44 49 4f 00 00",
-        "persist_tail_hex": "4e"
+        "persist_tail_hex": "4e",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIIRADIO",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -616,7 +1135,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 75 39",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 41 55 58 31 00 00",
-        "persist_tail_hex": "93"
+        "persist_tail_hex": "93",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIAUX1",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -627,7 +1156,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 75 3f",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 41 55 58 32 00 00",
-        "persist_tail_hex": "9b"
+        "persist_tail_hex": "9b",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIAUX2",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -638,7 +1177,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 75 3a",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 53 49 50 48 4f 4e 4f 00 00",
-        "persist_tail_hex": "c0"
+        "persist_tail_hex": "c0",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?SIPHONO",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -649,7 +1198,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 91",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 4f 4e 00 00",
-        "persist_tail_hex": "cb"
+        "persist_tail_hex": "cb",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2ON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -660,7 +1219,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 92",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 4f 46 46 00 00",
-        "persist_tail_hex": "6a"
+        "persist_tail_hex": "6a",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2OFF",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -671,7 +1240,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 93",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 55 50 00 00",
-        "persist_tail_hex": "94"
+        "persist_tail_hex": "94",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2UP",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -682,7 +1261,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 94",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 44 4f 57 4e 00 00",
-        "persist_tail_hex": "2e"
+        "persist_tail_hex": "2e",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2DOWN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -693,7 +1282,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 95",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 4d 55 4f 4e 00 00",
-        "persist_tail_hex": "30"
+        "persist_tail_hex": "30",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2MUON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -704,7 +1303,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 96",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 4d 55 4f 46 46 00 00",
-        "persist_tail_hex": "cf"
+        "persist_tail_hex": "cf",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2MUOFF",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -715,7 +1324,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 97",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 4e 45 54 00 00",
-        "persist_tail_hex": "52"
+        "persist_tail_hex": "52",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2NET",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -726,7 +1345,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 98",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 55 53 42 00 00",
-        "persist_tail_hex": "19"
+        "persist_tail_hex": "19",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2USB",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -737,7 +1366,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 99",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 42 54 00 00",
-        "persist_tail_hex": "70"
+        "persist_tail_hex": "70",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2BT",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -748,7 +1387,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 5f 9a",
         "data_hex": "00 43 00 3f 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 32 54 55 4e 45 52 00 00",
-        "persist_tail_hex": "e7"
+        "persist_tail_hex": "e7",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?Z2TUNER",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -759,7 +1408,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 27 14",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 4d 4f 4e 00 00",
-        "persist_tail_hex": "84"
+        "persist_tail_hex": "84",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?ZMON",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -770,7 +1429,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 27 15",
         "data_hex": "00 41 00 3d 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 5a 4d 4f 46 46 00 00",
-        "persist_tail_hex": "23"
+        "persist_tail_hex": "23",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?ZMOFF",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -781,7 +1450,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 71",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 50 41 4e 55 50 00 00",
-        "persist_tail_hex": "31"
+        "persist_tail_hex": "31",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TPANUP",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -792,7 +1471,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 72",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 50 41 4e 44 4f 57 4e 00 00",
-        "persist_tail_hex": "cb"
+        "persist_tail_hex": "cb",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TPANDOWN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -803,7 +1492,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 73",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 46 41 4e 55 50 00 00",
-        "persist_tail_hex": "44"
+        "persist_tail_hex": "44",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TFANUP",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -814,7 +1513,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 74",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 46 41 4e 44 4f 57 4e 00 00",
-        "persist_tail_hex": "de"
+        "persist_tail_hex": "de",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TFANDOWN",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -825,7 +1534,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 75",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 4d 41 4e 46 4d 00 00",
-        "persist_tail_hex": "f5"
+        "persist_tail_hex": "f5",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TMANFM",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -836,7 +1555,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 11 76",
         "data_hex": "00 42 00 3e 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 54 4d 41 4e 41 4d 00 00",
-        "persist_tail_hex": "ec"
+        "persist_tail_hex": "ec",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?TMANAM",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -847,7 +1576,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 38 81",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 51 55 49 43 4b 31 00 00",
-        "persist_tail_hex": "c4"
+        "persist_tail_hex": "c4",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSQUICK1",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -858,7 +1597,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 38 82",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 51 55 49 43 4b 32 00 00",
-        "persist_tail_hex": "c7"
+        "persist_tail_hex": "c7",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSQUICK2",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -869,7 +1618,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 38 83",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 51 55 49 43 4b 33 00 00",
-        "persist_tail_hex": "ca"
+        "persist_tail_hex": "ca",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSQUICK3",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -880,7 +1639,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 38 84",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 53 51 55 49 43 4b 34 00 00",
-        "persist_tail_hex": "cd"
+        "persist_tail_hex": "cd",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MSQUICK4",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -891,7 +1660,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 33 35 00 00",
-        "persist_tail_hex": "ec"
+        "persist_tail_hex": "ec",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV35",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -902,7 +1681,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 37 30 00 00",
-        "persist_tail_hex": "eb"
+        "persist_tail_hex": "eb",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV70",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -913,7 +1702,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 36 30 00 00",
-        "persist_tail_hex": "9a"
+        "persist_tail_hex": "9a",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV60",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -924,7 +1723,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 40 00 3c 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 4d 56 36 35 00 00",
-        "persist_tail_hex": "a4"
+        "persist_tail_hex": "a4",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?MV65",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -935,7 +1744,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 45 00 41 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 44 49 4d 25 32 30 4f 46 46 00 00",
-        "persist_tail_hex": "b9"
+        "persist_tail_hex": "b9",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?DIM%20OFF",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -946,7 +1765,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 45 00 41 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 44 49 4d 25 32 30 44 41 52 00 00",
-        "persist_tail_hex": "6f"
+        "persist_tail_hex": "6f",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?DIM%20DAR",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -957,7 +1786,17 @@
         "library_type": 33,
         "command_code": "00 00 00 00 00 00",
         "data_hex": "00 44 00 40 68 74 74 70 3a 2f 2f 31 39 32 2e 31 36 38 2e 30 2e 37 34 3a 38 30 38 30 2f 67 6f 66 6f 72 6d 2f 66 6f 72 6d 69 50 68 6f 6e 65 41 70 70 44 69 72 65 63 74 2e 78 6d 6c 3f 50 53 53 50 25 32 30 31 00 00",
-        "persist_tail_hex": "f8"
+        "persist_tail_hex": "f8",
+        "decoded": {
+          "class": "wifi_ip",
+          "trailer_hex": "",
+          "fields": {
+            "url": "http://192.168.0.74:8080/goform/formiPhoneAppDirect.xml?PSSP%201",
+            "method": "GET",
+            "headers": [],
+            "body": ""
+          }
+        }
       }
     },
     {
@@ -1241,6 +2080,12 @@
         "input_index": 4,
         "fid": 1213,
         "name": "PS5"
+      },
+      {
+        "command_id": 16,
+        "input_index": 6,
+        "fid": 1212,
+        "name": "RetroTINK"
       }
     ],
     "control_keys": {

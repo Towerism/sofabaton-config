@@ -9,12 +9,33 @@ import re
 import shutil
 from pathlib import Path
 
-from sofabaton import AsyncXProxy
+from sofabaton import AsyncXProxy, macros
 from sofabaton.hub_sync import build_hub_sync_plan
 
 KINDS = ("devices", "activities")
 # Change on every capture, so they would make every export a diff.
 VOLATILE = {"captured_at", "fetched_at", "_progress_total_steps"}
+# Change whenever an activity runs: whether the device is on, and the input it was last switched to.
+LIVE_STATE = ("power_state", "input_flag")
+
+_library_record_start = macros._record_start_header
+
+
+def _record_start(payload):
+    """Let the library read a macro that spans three or more of the hub's messages.
+
+    sofabaton-x 0.2.9 takes only 1 or 2 for the number of messages. For a longer
+    macro it returns the activity with no macros at all, and an export would
+    save it that way.
+    """
+    pages = int.from_bytes(payload[4:6], "big")
+    if not 3 <= pages <= 64:
+        return _library_record_start(payload)
+    header = _library_record_start(payload[:5] + b"\x01" + payload[6:])
+    return header and (*header[:3], pages)
+
+
+macros._record_start_header = _record_start
 
 
 def _display_order(rows):
@@ -25,7 +46,7 @@ def _display_order(rows):
 
 def _clean(row):
     row = {k: v for k, v in row.items() if k not in VOLATILE}
-    row["device"] = {k: v for k, v in row["device"].items() if k != "power_state"}
+    row["device"] = {k: v for k, v in row["device"].items() if k not in LIVE_STATE}
     return row
 
 
@@ -62,16 +83,17 @@ def load_config(directory):
 
 
 def desired_state(baseline, config):
-    """The config with each device's live power byte, which the files leave out.
+    """The config with each device's LIVE_STATE values, which the files leave out.
 
-    The planner treats power_state as part of a device's record, so without it
-    every device would look edited; it is live state, not configuration.
+    The planner treats them as part of a device's record, so without them
+    every device would look edited; they are live state, not configuration.
     """
-    live = {row["device"]["device_id"]: row["device"].get("power_state", 0) for kind in KINDS for row in baseline[kind]}
+    live = {row["device"]["device_id"]: row["device"] for kind in KINDS for row in baseline[kind]}
     desired = copy.deepcopy(config)
     for kind in KINDS:
         for row in desired[kind]:
-            row["device"]["power_state"] = live.get(row["device"]["device_id"], 0)
+            for key in LIVE_STATE:
+                row["device"][key] = live.get(row["device"]["device_id"], {}).get(key, 0)
     return desired
 
 

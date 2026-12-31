@@ -1,0 +1,1231 @@
+{
+  "kind": "activity_backup",
+  "schema_version": 4,
+  "complete": true,
+  "device": {
+    "device_id": 106,
+    "name": "Play Retro",
+    "brand": null,
+    "device_class": null,
+    "device_class_code": null,
+    "icon": 6,
+    "sort": 6,
+    "code_type": 0,
+    "device_type": 0,
+    "code_id_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "hide": 0,
+    "channel": 0,
+    "ip_address": null,
+    "poll_time": -1,
+    "input_mode": 0,
+    "inputs_configured": false,
+    "power_mode": 0,
+    "power_style": 0,
+    "share_mode": 0,
+    "tail_flag": 0,
+    "tail_marker": 0,
+    "extras": null,
+    "color_id": 2,
+    "bt_mode": 0,
+    "entity_type": "activity"
+  },
+  "button_bindings": [
+    {
+      "button_id": 182,
+      "button_name": "VOL_UP",
+      "device_id": 1,
+      "command_id": 3,
+      "long_press_device_id": null,
+      "long_press_command_id": null
+    },
+    {
+      "button_id": 184,
+      "button_name": "MUTE",
+      "device_id": 1,
+      "command_id": 5,
+      "long_press_device_id": null,
+      "long_press_command_id": null
+    },
+    {
+      "button_id": 185,
+      "button_name": "VOL_DOWN",
+      "device_id": 1,
+      "command_id": 4,
+      "long_press_device_id": null,
+      "long_press_command_id": null
+    }
+  ],
+  "favorite_slots": [
+    {
+      "button_id": 6,
+      "device_id": 1,
+      "command_id": 88
+    },
+    {
+      "button_id": 7,
+      "device_id": 1,
+      "command_id": 89
+    },
+    {
+      "button_id": 8,
+      "device_id": 1,
+      "command_id": 85
+    },
+    {
+      "button_id": 9,
+      "device_id": 1,
+      "command_id": 86
+    },
+    {
+      "button_id": 10,
+      "device_id": 1,
+      "command_id": 87
+    },
+    {
+      "button_id": 12,
+      "device_id": 4,
+      "command_id": 2
+    },
+    {
+      "button_id": 13,
+      "device_id": 4,
+      "command_id": 1
+    }
+  ],
+  "macros": [
+    {
+      "button_id": 1,
+      "name": "Movie 0dB",
+      "steps": [
+        {
+          "device_id": 1,
+          "command_id": 89,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 1,
+          "command_id": 85,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 9,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 2,
+      "name": "Movie -10dB",
+      "steps": [
+        {
+          "device_id": 1,
+          "command_id": 89,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 1,
+          "command_id": 86,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 90,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 3,
+      "name": "Movie -20dB",
+      "steps": [
+        {
+          "device_id": 1,
+          "command_id": 89,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 1,
+          "command_id": 87,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 91,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 4,
+      "name": "TV -15dB",
+      "steps": [
+        {
+          "device_id": 1,
+          "command_id": 88,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 1,
+          "command_id": 85,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 92,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 5,
+      "name": "TV -20dB",
+      "steps": [
+        {
+          "device_id": 1,
+          "command_id": 89,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 1,
+          "command_id": 86,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 93,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 11,
+      "name": "Movie -15dB",
+      "steps": [
+        {
+          "device_id": 1,
+          "command_id": 88,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 1,
+          "command_id": 86,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 94,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 198,
+      "name": "POWER_ON",
+      "steps": [
+        {
+          "device_id": 4,
+          "command_id": 198,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 198,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 198,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 4,
+          "command_id": 198,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 2,
+          "command_id": 198,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 6,
+          "command_id": 198,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 197,
+          "button_code": 0,
+          "duration": 6,
+          "delay": 255
+        },
+        {
+          "device_id": 4,
+          "command_id": 197,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 197,
+          "button_code": 0,
+          "duration": 6,
+          "delay": 255
+        },
+        {
+          "device_id": 4,
+          "command_id": 197,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 2,
+          "command_id": 197,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 6,
+          "command_id": 197,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 40
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 19,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 3
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 110,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 110,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 110,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        }
+      ]
+    },
+    {
+      "button_id": 199,
+      "name": "POWER_OFF",
+      "steps": [
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 19,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 3
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 110,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 23,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 110,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 107,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 21,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 1
+        },
+        {
+          "device_id": 2,
+          "command_id": 110,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 2
+        },
+        {
+          "device_id": 2,
+          "command_id": 25,
+          "button_code": 0,
+          "duration": 0,
+          "delay": 255
+        },
+        {
+          "device_id": 255,
+          "command_id": 255,
+          "button_code": 281474976710655,
+          "duration": 255,
+          "delay": 4
+        },
+        {
+          "device_id": 4,
+          "command_id": 199,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 199,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 4,
+          "command_id": 199,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 2,
+          "command_id": 199,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 6,
+          "command_id": 199,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        },
+        {
+          "device_id": 1,
+          "command_id": 199,
+          "button_code": 0,
+          "duration": 1,
+          "delay": 255
+        }
+      ]
+    }
+  ],
+  "referenced_source_device_ids": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "favorites_order": [
+    1,
+    2,
+    11,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+  ],
+  "editable": true
+}
