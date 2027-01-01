@@ -86,22 +86,22 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "sofabaton-x", specifier = "==0.2.6" }]
+requires-dist = [{ name = "sofabaton-x", specifier = "==0.2.9" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pytest", specifier = ">=8" }]
 
 [[package]]
 name = "sofabaton-x"
-version = "0.2.6"
+version = "0.2.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ifaddr" },
     { name = "zeroconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/db/d9/f578b4b472a48a1f1a15ddd4102d1fb0649adb489ccf2348355a4021a65d/sofabaton_x-0.2.6.tar.gz", hash = "sha256:fdf5ab7565cfb1dd60969c9afc95ebbbc067dfbdde6d37d31687a1ce8ff29ca9", size = 528145, upload-time = "2026-10-30T15:27:02.741Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1e/1c/7ab6c244ba70349fb00b1b88b314a779ea56ac9894675f795f26d6cd39cb/sofabaton_x-0.2.9.tar.gz", hash = "sha256:40fbfb1a6814375d3cd482e9be45c24299e255ad105ed5a7b2ade3a90c9a4721", size = 592559, upload-time = "2026-12-18T10:14:33.052Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/41/1b/5dacbbc693bc5197d6c48ea6ceeea7cbc243b8f6cbf4ef957638f9361030/sofabaton_x-0.2.6-py3-none-any.whl", hash = "sha256:a17d7267b7853e5ca9700a2d7c2656fbacafea992c822756552bbe4f1c610862", size = 516838, upload-time = "2026-10-30T15:27:01.204Z" },
+    { url = "https://files.pythonhosted.org/packages/74/e4/884196375ce2063ea2b24b392ad71fea357915f5706509cf62dcd70b169b/sofabaton_x-0.2.9-py3-none-any.whl", hash = "sha256:14eb5937533cfcb326e559459676f8b2f49191de669f5f98d6fa4b3349589a98", size = 578929, upload-time = "2026-12-18T10:14:31.123Z" },
 ]
 
 [[package]]
